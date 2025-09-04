@@ -1,0 +1,21 @@
+# Dependências locais, que serão instaladas dentro do container
+node_modules
+
+# Arquivos de log do NPM
+npm-debug.log
+
+# Pasta de build/dist (será gerada dentro do container)
+build
+dist
+
+# Arquivos do Docker
+Dockerfile
+.dockerignore
+
+# Git
+.git
+.gitignore
+
+# Outros
+.env
+README.md
